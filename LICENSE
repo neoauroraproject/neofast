@@ -1,0 +1,14 @@
+NeoFast — Copyright (c) 2026 NeoAurora. All rights reserved.
+
+The NeoFast application binaries published in this repository's Releases are
+proprietary software. You may download, install and use them on your own
+devices. You may not redistribute, sell, decompile, modify or circumvent the
+licensing of the application except where the law expressly permits it.
+
+The website files under docs/ may be viewed and linked to freely.
+
+NeoFast includes third-party components under their own licenses, among them
+wireguard-go (MIT), Wintun (prebuilt, redistributable, (c) WireGuard LLC),
+Wails (MIT) and React (MIT). Their notices ship with the application.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

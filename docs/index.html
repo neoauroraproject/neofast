@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeoFast — نئوفست</title>
+<meta name="description" content="NeoFast: a game connection optimizer for Windows. Lower ping, jitter and packet loss — only your game's traffic.">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#2ee6a6;--accent-deep:#14b981;--on-accent:#04150e;--bg:#f3f5f4;--surface:#fff;--ink:#101413;--muted:#5d6763;--line:#e3e8e6;--hero:#111614;--hero-ink:#fff;--radius:22px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e0d;--surface:#151a18;--ink:#eef3f1;--muted:#9aa5a1;--line:#242b28}}
+:root[data-theme="dark"]{--bg:#0b0e0d;--surface:#151a18;--ink:#eef3f1;--muted:#9aa5a1;--line:#242b28}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Vazirmatn,"Segoe UI",system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:10px}
+.lang{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}
+.hero{background:var(--hero);color:var(--hero-ink);border-radius:32px;padding:56px 40px;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;overflow:hidden}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.15;margin:0 0 14px}
+.hero p{color:#c4cfcb;margin:0 0 26px;max-width:46ch}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none;padding:15px 26px;border-radius:999px;box-shadow:0 10px 40px -10px var(--accent)}
+.cta:hover{background:#5cf0bf}
+.meta{display:block;margin-top:12px;font-size:13px;color:#93a09b}
+.hero img{width:100%;border-radius:18px;box-shadow:0 30px 80px -30px #000}
+h2{font-size:28px;margin:64px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card b{display:block;font-size:17px;margin-bottom:6px}
+.card span{color:var(--muted);font-size:14.5px}
+.dot{width:40px;height:40px;border-radius:12px;background:color-mix(in srgb,var(--accent) 18%,transparent);display:grid;place-items:center;margin-bottom:14px;color:var(--accent-deep)}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.shots figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px}
+.shots img{width:100%;border-radius:14px;display:block}
+.shots figcaption{color:var(--muted);font-size:14px;padding:8px 4px 2px}
+.install{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px}
+.install ol{margin:0;padding-inline-start:20px}
+footer{color:var(--muted);font-size:14px;padding:48px 0 32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:36px 22px}.grid{grid-template-columns:1fr 1fr}.shots{grid-template-columns:1fr}}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#"><img src="assets/icon.png" alt=""><span data-k="name">نئوفست</span></a>
+    <button class="lang" id="lang" type="button">English</button>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1 data-k="tagline">مسیر کوتاه‌تر تا سرور بازی</h1>
+      <p data-k="intro"></p>
+      <a class="cta" id="dl" href="https://github.com/neoauroraproject/neofast/releases/latest">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+        <span data-t="download">دانلود برای ویندوز</span>
+      </a>
+      <span class="meta" id="ver"></span>
+    </div>
+    <img id="heroShot" src="assets/screens/direct-pubg-fa.png" alt="">
+  </section>
+
+  <h2 data-t="featuresTitle">چرا نئوفست</h2>
+  <div class="grid" id="features"></div>
+
+  <h2 data-t="screensTitle">نگاهی به برنامه</h2>
+  <div class="shots" id="shots"></div>
+
+  <h2 data-t="installTitle">نصب</h2>
+  <div class="install"><ol id="steps"></ol></div>
+
+  <footer>
+    <span>© 2026 NeoFast</span>
+    <span><a href="https://github.com/neoauroraproject/neofast" data-t="source">صفحه‌ی گیت‌هاب</a> · <a href="https://github.com/neoauroraproject/neofast/issues" data-t="support">پشتیبانی</a></span>
+  </footer>
+</div>
+<script>
+const T = {
+  fa: {download:"دانلود برای ویندوز", featuresTitle:"چرا نئوفست", screensTitle:"نگاهی به برنامه", installTitle:"نصب", source:"صفحه‌ی گیت‌هاب", support:"پشتیبانی", other:"English",
+       steps:["فایل نصب را دانلود و اجرا کنید.","برای دیدن پینگ نیازی به ثبت‌نام نیست.","برای بوست، لایسنس خود را فعال کنید."], ver:(v,d,s)=>`نسخه‌ی ${v} · ${d} · ${s}`},
+  en: {download:"Download for Windows", featuresTitle:"Why NeoFast", screensTitle:"A look inside", installTitle:"Install", source:"GitHub", support:"Support", other:"فارسی",
+       steps:["Download and run the installer.","Checking your ping needs no account.","Activate your license to boost."], ver:(v,d,s)=>`Version ${v} · ${d} · ${s}`}
+};
+const icons = {gauge:"M12 14l4-4M3.5 15a9 9 0 1 1 17 0", target:"M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0-6 0M12 3v3m0 12v3M3 12h3m12 0h3", globe:"M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18", route:"M6 19a2 2 0 1 0 0-4a2 2 0 0 0 0 4M18 9a2 2 0 1 0 0-4a2 2 0 0 0 0 4M8 17h6a4 4 0 0 0 0-8h-4", grid:"M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z", undo:"M9 14 4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3"};
+let site, lang = (()=>{try{return localStorage.getItem("lang")||"fa"}catch{return "fa"}})(), rel;
+const $ = s => document.querySelector(s);
+function render(){
+  const t = T[lang]; document.documentElement.lang = lang; document.documentElement.dir = lang==="fa"?"rtl":"ltr";
+  document.querySelectorAll("[data-t]").forEach(e => e.textContent = t[e.dataset.t]);
+  $("#lang").textContent = t.other;
+  if (!site) return;
+  document.querySelectorAll("[data-k]").forEach(e => e.textContent = site[e.dataset.k][lang]);
+  $("#features").innerHTML = site.features.map(f => `<div class="card"><div class="dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[f.icon]||""}"/></svg></div><b>${f[lang][0]}</b><span>${f[lang][1]}</span></div>`).join("");
+  const shots = site.screens.filter(s => s.lang===lang || !site.screens.some(x => x.lang===lang && x.src!==s.src && x[lang]===s[lang]));
+  $("#shots").innerHTML = shots.map(s => `<figure><img loading="lazy" src="${s.src}" alt="${s[lang]}"><figcaption>${s[lang]}</figcaption></figure>`).join("");
+  $("#heroShot").src = lang==="fa" ? "assets/screens/direct-pubg-fa.png" : "assets/screens/direct-pubg-en.png";
+  $("#steps").innerHTML = t.steps.map(s=>`<li>${s}</li>`).join("") + `<li>${site.requirements[lang]}</li>`;
+  if (rel) {
+    const d = new Date(rel.published_at).toLocaleDateString(lang==="fa"?"fa-IR":"en-US");
+    $("#ver").textContent = t.ver(rel.tag_name.replace(/^v/,""), d, `${Math.round(rel.size/1048576*10)/10} MB`);
+  }
+}
+$("#lang").onclick = () => { lang = lang==="fa"?"en":"fa"; try{localStorage.setItem("lang",lang)}catch{} render(); };
+fetch("site.json").then(r=>r.json()).then(j=>{site=j; render();});
+// latest release → direct installer link + version (public GitHub API, no token)
+fetch("https://api.github.com/repos/neoauroraproject/neofast/releases/latest").then(r=>r.ok?r.json():null).then(j=>{
+  if (!j) return; const a = (j.assets||[]).find(a=>/Setup-.*\.exe$/i.test(a.name));
+  if (a) { $("#dl").href = a.browser_download_url; rel = {...j, size:a.size}; render(); }
+}).catch(()=>{});
+render();
+</script>
+</body>
+</html>
