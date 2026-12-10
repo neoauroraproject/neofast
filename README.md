@@ -9,7 +9,7 @@
 ### 🌐 [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/)
 
 [![Download for Windows](https://img.shields.io/github/v/release/neoauroraproject/neofast?label=Download%20for%20Windows&logo=windows&logoColor=white&style=for-the-badge&color=2ee6a6&labelColor=0c100f)](https://github.com/neoauroraproject/neofast/releases/latest)
-[![Buy on Telegram](https://img.shields.io/badge/Buy-@NEOFASTGAME-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0c100f)](https://t.me/NEOFASTGAME)
+[![Buy on Telegram](https://img.shields.io/badge/Buy-@neofastgame-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0c100f)](https://t.me/neofastgame)
 [![Website](https://img.shields.io/badge/Website-neofast-2ee6a6?style=for-the-badge&labelColor=0c100f)](https://neoauroraproject.github.io/neofast/)
 
 [فارسی](#فارسی) · [English](#english)
@@ -58,7 +58,7 @@
 
 1. آخرین نسخه را از [Releases](https://github.com/neoauroraproject/neofast/releases/latest) یا [سایت](https://neoauroraproject.github.io/neofast/) بگیرید: `NeoFast-Setup-<نسخه>-amd64.exe`
 2. اجرا و نصب کنید (ویندوز ۱۰ نسخه‌ی ۱۸۰۹ به بعد یا ویندوز ۱۱، ۶۴ بیتی).
-3. دیدن پینگ رایگان است و ثبت‌نام نمی‌خواهد. برای بوست، اشتراک را از ربات تلگرام [@NEOFASTGAME](https://t.me/NEOFASTGAME) بخرید و کلید لایسنس را در برنامه وارد کنید.
+3. دیدن پینگ رایگان است و ثبت‌نام نمی‌خواهد. برای بوست، اشتراک را از ربات تلگرام [@neofastgame](https://t.me/neofastgame) بخرید و کلید لایسنس را در برنامه وارد کنید.
 
 > ویندوز ممکن است هنگام نصب هشدار SmartScreen بدهد؛ روی «More info» و سپس «Run anyway» بزنید. هش SHA-256 هر فایل در صفحه‌ی Release آمده است.
 
@@ -68,7 +68,7 @@
 
 **ممکن است بن شوم؟** نئوفست فقط در سطح شبکه کار می‌کند و به فایل، حافظه یا پروسه‌ی بازی دست نمی‌زند. ترافیک ضدتقلب هم از همان مسیر بازی می‌رود.
 
-**پشتیبانی** — ربات تلگرام [@NEOFASTGAME](https://t.me/NEOFASTGAME)، داخل برنامه (منوی پشتیبانی) یا بخش [Issues](https://github.com/neoauroraproject/neofast/issues).
+**پشتیبانی** — ربات تلگرام [@neofastgame](https://t.me/neofastgame)، داخل برنامه (منوی پشتیبانی) یا بخش [Issues](https://github.com/neoauroraproject/neofast/issues).
 
 </div>
 
@@ -80,7 +80,7 @@
 
 NeoFast is a game connection optimizer for Windows. It sends **only your game's traffic** over dedicated, stable routes to cut ping, jitter and packet loss. It is **not a VPN**: your browser, downloads and other apps are untouched.
 
-🌐 **Website:** [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/) · 🛒 **Buy:** Telegram [@NEOFASTGAME](https://t.me/NEOFASTGAME)
+🌐 **Website:** [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/) · 🛒 **Buy:** Telegram [@neofastgame](https://t.me/neofastgame)
 
 - **Real ping, no sign-up** — see your direct ping, jitter and loss to every region of a game before you pay anything.
 - **Your actual match server** — while you play, see which server and region you're on and its live ping.
@@ -98,6 +98,6 @@ NeoFast is a game connection optimizer for Windows. It sends **only your game's 
 </tr>
 </table>
 
-**Install:** download `NeoFast-Setup-<version>-amd64.exe` from [Releases](https://github.com/neoauroraproject/neofast/releases/latest) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a subscription from [@NEOFASTGAME](https://t.me/NEOFASTGAME).
+**Install:** download `NeoFast-Setup-<version>-amd64.exe` from [Releases](https://github.com/neoauroraproject/neofast/releases/latest) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a subscription from [@neofastgame](https://t.me/neofastgame).
 
 This repository hosts the public releases, the update feed and the website. The application is proprietary; see [LICENSE](LICENSE).
