@@ -190,6 +190,29 @@ h2.t{font-size:clamp(28px,3.8vw,44px);line-height:1.25;margin:8px 0 12px;font-we
 .game::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint)}
 .marquee-note{text-align:center;color:var(--dim);font-size:14px;margin:14px 0 0}
 
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.shot{position:relative;margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line2);background:#0b0f0e;cursor:zoom-in;padding:0;text-align:start;transition:transform .5s var(--ease),border-color .4s,box-shadow .5s var(--ease)}
+.shot:hover{transform:translateY(-4px);border-color:rgba(46,230,166,.35);box-shadow:0 24px 50px -24px rgba(0,0,0,.9),0 0 50px -20px rgba(46,230,166,.4)}
+.shot img{width:100%;height:auto;aspect-ratio:1440/916;object-fit:cover;object-position:top;transition:transform 1s var(--ease)}
+.shot:hover img{transform:scale(1.03)}
+.shot span{position:absolute;inset-inline:0;bottom:0;padding:26px 16px 12px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(4,8,7,.92))}
+.shot.wide{grid-column:span 2;grid-row:span 2}
+.shot.wide img{height:100%;aspect-ratio:auto}
+.lb{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:60px 70px 70px;background:rgba(3,6,5,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;pointer-events:none;transition:opacity .35s var(--ease)}
+.lb[hidden]{display:none}
+.lb.open{opacity:1;pointer-events:auto}
+.lb figure{margin:0;max-width:min(1300px,100%);display:flex;flex-direction:column;align-items:center;gap:14px;transform:scale(.97);transition:transform .45s var(--ease)}
+.lb.open figure{transform:none}
+.lb img{max-width:100%;max-height:calc(100vh - 170px);border-radius:14px;border:1px solid var(--line2);box-shadow:0 40px 100px -30px #000}
+.lb figcaption{color:var(--muted);font-size:15px;text-align:center}
+.lb button{position:absolute;width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:rgba(20,30,27,.8);color:var(--text);cursor:pointer;display:grid;place-items:center;font-size:22px;line-height:1;transition:border-color .2s,background .2s}
+.lb button:hover{border-color:var(--mint);background:rgba(46,230,166,.15)}
+.lb .x{top:16px;inset-inline-end:16px}
+.lb .pv{inset-inline-start:14px;top:50%;margin-top:-23px}
+.lb .nx{inset-inline-end:14px;top:50%;margin-top:-23px}
+.lb .count{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:var(--dim);font-size:13px}
+
 /* get it */
 .get{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .card{position:relative;border-radius:28px;padding:32px;overflow:hidden;display:flex;flex-direction:column}
@@ -236,6 +259,8 @@ footer a:hover{color:var(--mint)}
   .nav ul{display:none}
   .feats{grid-template-columns:1fr 1fr}
   .get{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .shot.wide{grid-row:auto}
   .win-body{grid-template-columns:1fr}
   .rail{display:none}
 }
@@ -247,6 +272,10 @@ footer a:hover{color:var(--mint)}
   .nav .btn-sm{width:40px;padding:0}
   .cta-row .btn{flex:1 1 100%}
   .feats{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr}
+  .shot.wide{grid-column:auto}
+  .lb{padding:56px 10px 60px}
+  .lb .pv,.lb .nx{top:auto;bottom:10px;margin:0}
   .facts b{font-size:14px}
   .facts div{padding:8px 10px}
   .card{padding:24px}
@@ -316,6 +345,7 @@ footer a:hover{color:var(--mint)}
     <a class="brand" href="#top"><img src="assets/logo-192.png" alt="" width="34" height="34"><span data-en="NeoFast">نئوفست</span></a>
     <ul>
       <li><a href="#features" data-en="Features">ویژگی‌ها</a></li>
+      <li><a href="#gallery" data-en="Screenshots">تصاویر</a></li>
       <li><a href="#get" data-en="Download & buy">دانلود و خرید</a></li>
       <li><a href="#faq" data-en="FAQ">سؤالات</a></li>
     </ul>
@@ -411,6 +441,31 @@ footer a:hover{color:var(--mint)}
   <div class="marquee rv" aria-label="Supported games"><div class="track" id="track"></div></div>
   <p class="marquee-note" data-en="…and any other game, learned while you play">…و هر بازی دیگری که حین بازی یاد گرفته می‌شود</p>
 </section>
+
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow" data-en="Screenshots">تصاویر برنامه</span>
+      <h2 class="t" data-en="A look inside NeoFast">نگاهی به داخل نئوفست</h2>
+    </div>
+    <div class="gal" id="gal">
+      <button class="shot wide rv" type="button"><img src="assets/gallery/stats-fa.webp" alt="" loading="lazy" width="1280" height="804"><span data-en="Live stats: direct ping vs NeoFast">آمار زنده: پینگ مستقیم در برابر نئوفست</span></button>
+      <button class="shot rv d1" type="button"><img src="assets/gallery/library-fa-dark.webp" data-en-src="assets/gallery/library-en-dark.webp" alt="" loading="lazy" width="1440" height="916"><span data-en="Game library, found automatically">کتابخانه‌ی بازی‌ها، خودکار</span></button>
+      <button class="shot rv d2" type="button"><img src="assets/gallery/direct-pubg-fa.webp" data-en-src="assets/gallery/direct-pubg-en.webp" alt="" loading="lazy" width="1440" height="917"><span data-en="Your ping to every PUBG region">پینگ شما تا همه‌ی مناطق پابجی</span></button>
+      <button class="shot rv" type="button"><img src="assets/gallery/direct-cs2-fa.webp" data-en-src="assets/gallery/direct-cs2-en.webp" alt="" loading="lazy" width="1440" height="916"><span data-en="Counter-Strike 2, region by region">کانتر استرایک ۲، منطقه به منطقه</span></button>
+      <button class="shot rv d1" type="button"><img src="assets/gallery/firstrun-syscheck-fa.webp" data-en-src="assets/gallery/firstrun-syscheck-en.webp" alt="" loading="lazy" width="1440" height="916"><span data-en="System check on first run">بررسی سیستم در اولین اجرا</span></button>
+      <button class="shot rv d2" type="button"><img src="assets/gallery/update-feed-fa.webp" data-en-src="assets/gallery/update-feed-en.webp" alt="" loading="lazy" width="1440" height="916"><span data-en="Signed in-app updates">به‌روزرسانی امضاشده از داخل برنامه</span></button>
+    </div>
+  </div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot" hidden>
+  <button class="x" type="button" aria-label="Close">&times;</button>
+  <button class="pv" type="button" aria-label="Previous">&#8250;</button>
+  <button class="nx" type="button" aria-label="Next">&#8249;</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <span class="count" id="lbCount"></span>
+</div>
 
 <section class="sec" id="get">
   <div class="wrap">
@@ -509,6 +564,12 @@ function applyLang() {
     if (el.dataset.fa === undefined) el.dataset.fa = el.innerHTML;
     el.innerHTML = en ? el.dataset.en : el.dataset.fa;
   });
+  $$("img[data-en-src]").forEach(img => {
+    if (!img.dataset.faSrc) img.dataset.faSrc = img.getAttribute("src");
+    img.src = en ? img.dataset.enSrc : img.dataset.faSrc;
+  });
+  $(".lb .pv").innerHTML = en ? "&#8249;" : "&#8250;";
+  $(".lb .nx").innerHTML = en ? "&#8250;" : "&#8249;";
   $("#langBtn").textContent = en ? "فا" : "EN";
   document.title = en ? "NeoFast — A shorter path to your game server" : "نئوفست NeoFast — مسیر کوتاه‌تر تا سرور بازی";
   renderRelease(); demoText(); draw(true);
@@ -533,6 +594,41 @@ $$(".fc").forEach(c => c.addEventListener("pointermove", e => {
 /* ---------- games ---------- */
 const games = ["Counter-Strike 2","VALORANT","PUBG: BATTLEGROUNDS","Dota 2","League of Legends","Fortnite","Apex Legends","Call of Duty: Warzone","Rainbow Six Siege","Overwatch 2","EA SPORTS FC 25","Rocket League","Marvel Rivals","THE FINALS","Deadlock","Rust","Escape from Tarkov","GTA Online","Battlefield 2042","Destiny 2","War Thunder","World of Warcraft","Dead by Daylight","NARAKA: BLADEPOINT","Halo Infinite","Warframe","PUBG MOBILE","Call of Duty: Mobile","Free Fire","Mobile Legends","Clash Royale","Brawl Stars","Genshin Impact","Roblox"];
 $("#track").innerHTML = games.map(n => `<span class="game">${n}</span>`).join("").repeat(2);
+
+/* ---------- gallery lightbox ---------- */
+const shots = $$("#gal .shot"), lb = $("#lb");
+let cur = 0, lastFocus = null;
+function showShot(i) {
+  cur = (i + shots.length) % shots.length;
+  const s = shots[cur];
+  $("#lbImg").src = $("img", s).currentSrc || $("img", s).src;
+  $("#lbCap").textContent = $("span", s).textContent;
+  $("#lbCount").textContent = `${fmt(cur + 1)} / ${fmt(shots.length)}`;
+}
+function openLb(i) {
+  lastFocus = document.activeElement; showShot(i);
+  lb.hidden = false; requestAnimationFrame(() => lb.classList.add("open"));
+  document.body.style.overflow = "hidden"; $(".lb .x").focus();
+}
+function closeLb() {
+  lb.classList.remove("open"); document.body.style.overflow = "";
+  setTimeout(() => { lb.hidden = true; }, 350); lastFocus && lastFocus.focus();
+}
+shots.forEach((s, i) => s.addEventListener("click", () => openLb(i)));
+$(".lb .x").addEventListener("click", closeLb);
+$(".lb .pv").addEventListener("click", () => showShot(cur - 1));
+$(".lb .nx").addEventListener("click", () => showShot(cur + 1));
+lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+addEventListener("keydown", e => {
+  if (lb.hidden) return;
+  if (e.key === "Escape") closeLb();
+  const back = lang === "fa" ? "ArrowRight" : "ArrowLeft", fwd = lang === "fa" ? "ArrowLeft" : "ArrowRight";
+  if (e.key === back) showShot(cur - 1);
+  if (e.key === fwd) showShot(cur + 1);
+});
+let tx = 0;
+lb.addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, { passive: true });
+lb.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) showShot(cur + ((d > 0) === (lang === "fa") ? 1 : -1)); });
 
 /* =====================================================================
    Live demo of NeoFast's Stats page. Same drawing as the app's LiveChart

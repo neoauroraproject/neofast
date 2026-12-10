@@ -1,51 +1,76 @@
 <div align="center">
 
-<img src="docs/assets/icon.png" width="96" alt="">
+<a href="https://neoauroraproject.github.io/neofast/"><img src="docs/assets/logo-192.png" width="104" alt="NeoFast"></a>
 
-# NeoFast
+# NeoFast · نئوفست
 
 **مسیر کوتاه‌تر تا سرور بازی** · *A shorter path to your game server*
 
-[دانلود برای ویندوز](https://github.com/neoauroraproject/neofast/releases/latest) · [سایت](https://neoauroraproject.github.io/neofast/) · [English](#english)
+### 🌐 [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/)
+
+[![دانلود برای ویندوز](https://img.shields.io/github/v/release/neoauroraproject/neofast?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2&style=for-the-badge&color=2ee6a6&labelColor=0c100f)](https://github.com/neoauroraproject/neofast/releases/latest)
+[![خرید اشتراک](https://img.shields.io/badge/%D8%AE%D8%B1%DB%8C%D8%AF%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9-@neofastbot-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0c100f)](https://t.me/neofastbot)
+[![سایت](https://img.shields.io/badge/%D8%B3%D8%A7%DB%8C%D8%AA-neofast-2ee6a6?style=for-the-badge&labelColor=0c100f)](https://neoauroraproject.github.io/neofast/)
+
+[فارسی](#فارسی) · [English](#english)
+
+<img src="docs/assets/gallery/stats-fa.webp" alt="آمار زنده: پینگ مستقیم در برابر نئوفست" width="100%">
 
 </div>
 
 ---
 
-نئوفست یک بهینه‌ساز اتصال بازی برای ویندوز است. فقط ترافیک خودِ بازی را از مسیرهای اختصاصی و پایدار عبور می‌دهد تا پینگ، پرش پینگ (جیتر) و افت پکت کمتر شود. نئوفست **VPN نیست**: مرورگر و برنامه‌های دیگر دست نمی‌خورند.
+<a name="فارسی"></a>
 
-<img src="docs/assets/screens/direct-pubg-fa.png" alt="پینگ مستقیم پابجی به همه‌ی مناطق" width="100%">
+<div dir="rtl">
+
+نئوفست یک بهینه‌ساز اتصال بازی برای ویندوز است. **فقط ترافیک خودِ بازی** را از مسیرهای اختصاصی و پایدار عبور می‌دهد تا پینگ، نوسان (جیتر) و افت پکت کمتر شود. نئوفست **VPN نیست**: مرورگر، دانلودها و برنامه‌های دیگر دست نمی‌خورند.
 
 ## امکانات
 
-- **پینگ واقعی، بدون ثبت‌نام** — قبل از هر چیز ببینید همین الان از اینترنت خودتان به سرورهای هر منطقه‌ی بازی چند میلی‌ثانیه پینگ دارید.
-- **سرور واقعیِ مسابقه** — وقتی بازی می‌کنید، نئوفست نشان می‌دهد به کدام سرور و کدام منطقه وصل شده‌اید و پینگ زنده‌اش چقدر است.
-- **انتخاب منطقه** — مثلاً پابجی را روی سنگاپور ببرید، حتی اگر بازی خودش منطقه‌ی دیگری را انتخاب کند.
-- **چند مسیر هم‌زمان** — اگر یک مسیر مشکل پیدا کند، بدون قطع شدن بازی به مسیر سالم بعدی می‌رود.
-- **کتابخانه‌ی کامل بازی‌ها** — Steam، Epic، Riot، Battle.net، EA، Ubisoft، GOG، Rockstar و Xbox خودکار شناخته می‌شوند.
-- **کاملاً برگشت‌پذیر** — با توقف بوست یا حذف برنامه، تنظیمات شبکه‌ی ویندوز دقیقاً به حالت قبل برمی‌گردد.
-- **به‌روزرسانی امضاشده از داخل برنامه** — فقط نسخه‌هایی نصب می‌شوند که با کلید سازنده امضا شده‌اند.
+- **پینگ واقعی، بدون ثبت‌نام** — قبل از هر خریدی، پینگ، نوسان و افت پکت مستقیم خودتان را تا همه‌ی مناطق بازی ببینید.
+- **سرور واقعی مسابقه** — حین بازی می‌بینید به کدام سرور و منطقه وصل شده‌اید و پینگ زنده‌اش چقدر است.
+- **انتخاب منطقه** — منطقه را خودتان انتخاب کنید یا بگذارید «انتخاب خودکار منطقه» بهترین را بردارد.
+- **مسیر پشتیبان، آی‌پی ثابت** — اگر مسیر اصلی ضعیف شود، ترافیک بدون قطع شدن بازی جابه‌جا می‌شود و آی‌پی شما وسط مسابقه عوض نمی‌شود.
+- **۴۵+ بازی، بقیه را یاد می‌گیرد** — Steam، Epic، Riot، Battle.net، EA، Ubisoft، GOG، Rockstar و Xbox خودکار شناخته می‌شوند؛ بازی بدون قانون حین بازی یاد گرفته می‌شود.
+- **سازگار با ضدتقلب** — فقط در سطح شبکه کار می‌کند و به فایل یا حافظه‌ی بازی دست نمی‌زند.
+- **کاملاً برگشت‌پذیر** — بدون تغییر DNS، Winsock یا رجیستری؛ با توقف یا حذف برنامه، شبکه‌ی ویندوز دقیقاً مثل قبل می‌شود.
+- **به‌روزرسانی امضاشده** — فقط نسخه‌هایی نصب می‌شوند که با کلید سازنده امضا شده‌اند.
 
-<table><tr>
-<td><img src="docs/assets/screens/boost-cs2-fa-dark.png" alt="صفحه‌ی بوست"></td>
-<td><img src="docs/assets/screens/library-fa-light.png" alt="کتابخانه‌ی بازی‌ها"></td>
-</tr></table>
+## تصاویر
 
-## نصب
+</div>
 
-1. آخرین نسخه را از [Releases](https://github.com/neoauroraproject/neofast/releases/latest) بگیرید: `NeoFast-Setup-<نسخه>-amd64.exe`.
+<table>
+<tr>
+<td width="50%"><img src="docs/assets/gallery/library-fa-dark.webp" alt="کتابخانه‌ی بازی‌ها"><br><sub>کتابخانه‌ی بازی‌ها، خودکار</sub></td>
+<td width="50%"><img src="docs/assets/gallery/direct-pubg-fa.webp" alt="پینگ تا مناطق پابجی"><br><sub>پینگ شما تا همه‌ی مناطق پابجی</sub></td>
+</tr>
+<tr>
+<td><img src="docs/assets/gallery/direct-cs2-fa.webp" alt="کانتر استرایک ۲"><br><sub>کانتر استرایک ۲، منطقه به منطقه</sub></td>
+<td><img src="docs/assets/gallery/firstrun-syscheck-fa.webp" alt="بررسی سیستم"><br><sub>بررسی سیستم در اولین اجرا</sub></td>
+</tr>
+</table>
+
+<div dir="rtl">
+
+## نصب و خرید
+
+1. آخرین نسخه را از [Releases](https://github.com/neoauroraproject/neofast/releases/latest) یا [سایت](https://neoauroraproject.github.io/neofast/) بگیرید: `NeoFast-Setup-<نسخه>-amd64.exe`
 2. اجرا و نصب کنید (ویندوز ۱۰ نسخه‌ی ۱۸۰۹ به بعد یا ویندوز ۱۱، ۶۴ بیتی).
-3. برای دیدن پینگ نیازی به ثبت‌نام نیست؛ برای بوست، لایسنس خود را فعال کنید.
+3. دیدن پینگ رایگان است و ثبت‌نام نمی‌خواهد. برای بوست، اشتراک را از ربات تلگرام [@neofastbot](https://t.me/neofastbot) بخرید و کلید لایسنس را در برنامه وارد کنید.
 
-> ویندوز ممکن است هنگام نصب هشدار SmartScreen بدهد؛ روی «More info» و سپس «Run anyway» بزنید. هش هر فایل در صفحه‌ی Release آمده است.
+> ویندوز ممکن است هنگام نصب هشدار SmartScreen بدهد؛ روی «More info» و سپس «Run anyway» بزنید. هش SHA-256 هر فایل در صفحه‌ی Release آمده است.
 
 ## سؤال‌های رایج
 
-**آیا همه‌ی اینترنتم از نئوفست رد می‌شود؟** نه. فقط آدرس‌های سرور بازی‌ای که بوست کرده‌اید.
+**آیا همه‌ی اینترنتم از نئوفست رد می‌شود؟** نه. فقط سرورهای بازی‌ای که بوست کرده‌اید (و اگر بخواهید دیسکورد).
 
-**امن است؟** برنامه هیچ چیز دائمی در شبکه‌ی ویندوز تغییر نمی‌دهد و نسخه‌های جدید فقط با امضای معتبر نصب می‌شوند.
+**ممکن است بن شوم؟** نئوفست فقط در سطح شبکه کار می‌کند و به فایل، حافظه یا پروسه‌ی بازی دست نمی‌زند. ترافیک ضدتقلب هم از همان مسیر بازی می‌رود.
 
-**پشتیبانی** — از داخل برنامه (منوی پشتیبانی) یا بخش [Issues](https://github.com/neoauroraproject/neofast/issues).
+**پشتیبانی** — ربات تلگرام [@neofastbot](https://t.me/neofastbot)، داخل برنامه (منوی پشتیبانی) یا بخش [Issues](https://github.com/neoauroraproject/neofast/issues).
+
+</div>
 
 ---
 
@@ -53,16 +78,26 @@
 
 ## English
 
-NeoFast is a game connection optimizer for Windows. It sends only your game's traffic over dedicated, stable routes to cut ping, jitter and packet loss. It is **not a VPN**: your browser and other apps are untouched.
+NeoFast is a game connection optimizer for Windows. It sends **only your game's traffic** over dedicated, stable routes to cut ping, jitter and packet loss. It is **not a VPN**: your browser, downloads and other apps are untouched.
 
-- **Real ping, no sign-up** — see your direct ping to every region of a game before anything else.
-- **Your actual match server** — while you play, NeoFast shows which server and region you're on and its live ping.
-- **Pick the region** — e.g. take PUBG to Singapore even when the game would choose another region.
-- **Multiple paths** — if one path degrades, traffic moves to a healthy one without dropping the game.
-- **Full game library** — Steam, Epic, Riot, Battle.net, EA, Ubisoft, GOG, Rockstar and Xbox are detected automatically.
-- **Fully reversible** — stopping a boost or uninstalling restores Windows networking exactly as it was.
+🌐 **Website:** [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/) · 🛒 **Buy:** Telegram [@neofastbot](https://t.me/neofastbot)
+
+- **Real ping, no sign-up** — see your direct ping, jitter and loss to every region of a game before you pay anything.
+- **Your actual match server** — while you play, see which server and region you're on and its live ping.
+- **Pick the region** — choose it yourself, or let auto-region pick the best one by your ping.
+- **Standby path, same IP** — if the main path degrades, traffic moves over without dropping the game; your IP never changes mid-match.
+- **45+ games, learns the rest** — Steam, Epic, Riot, Battle.net, EA, Ubisoft, GOG, Rockstar and Xbox detected automatically.
+- **Anti-cheat friendly** — network-level only; never touches game files or memory.
+- **Fully reversible** — no DNS, Winsock or registry changes; stop or uninstall and Windows networking is exactly as before.
 - **Signed in-app updates** — only builds signed by the publisher's key are installed.
 
-**Install:** download `NeoFast-Setup-<version>-amd64.exe` from [Releases](https://github.com/neoauroraproject/neofast/releases/latest) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a license.
+<table>
+<tr>
+<td width="50%"><img src="docs/assets/gallery/library-en-dark.webp" alt="Game library"></td>
+<td width="50%"><img src="docs/assets/gallery/direct-pubg-en.webp" alt="Direct ping to PUBG regions"></td>
+</tr>
+</table>
+
+**Install:** download `NeoFast-Setup-<version>-amd64.exe` from [Releases](https://github.com/neoauroraproject/neofast/releases/latest) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a subscription from [@neofastbot](https://t.me/neofastbot).
 
 This repository hosts the public releases, the update feed and the website. The application is proprietary; see [LICENSE](LICENSE).
