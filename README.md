@@ -8,9 +8,9 @@
 
 ### 🌐 [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/)
 
-[![دانلود برای ویندوز](https://img.shields.io/github/v/release/neoauroraproject/neofast?label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2&style=for-the-badge&color=2ee6a6&labelColor=0c100f)](https://github.com/neoauroraproject/neofast/releases/latest)
-[![خرید اشتراک](https://img.shields.io/badge/%D8%AE%D8%B1%DB%8C%D8%AF%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%DA%A9-@neofastbot-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0c100f)](https://t.me/neofastbot)
-[![سایت](https://img.shields.io/badge/%D8%B3%D8%A7%DB%8C%D8%AA-neofast-2ee6a6?style=for-the-badge&labelColor=0c100f)](https://neoauroraproject.github.io/neofast/)
+[![Download for Windows](https://img.shields.io/github/v/release/neoauroraproject/neofast?label=Download%20for%20Windows&logo=windows&logoColor=white&style=for-the-badge&color=2ee6a6&labelColor=0c100f)](https://github.com/neoauroraproject/neofast/releases/latest)
+[![Buy on Telegram](https://img.shields.io/badge/Buy-@neofastbot-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0c100f)](https://t.me/neofastbot)
+[![Website](https://img.shields.io/badge/Website-neofast-2ee6a6?style=for-the-badge&labelColor=0c100f)](https://neoauroraproject.github.io/neofast/)
 
 [فارسی](#فارسی) · [English](#english)
 
