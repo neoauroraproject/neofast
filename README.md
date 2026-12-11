@@ -9,6 +9,7 @@
 ### 🌐 [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/)
 
 [![Download for Windows](https://img.shields.io/github/v/release/neoauroraproject/neofast?label=Download%20for%20Windows&logo=windows&logoColor=white&style=for-the-badge&color=2ee6a6&labelColor=0c100f)](https://github.com/neoauroraproject/neofast/releases/latest)
+[![Download for Android](https://img.shields.io/badge/Download%20for%20Android-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f)](https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.56/NeoFast-android.apk)
 [![Buy on Telegram](https://img.shields.io/badge/Buy-@neofastgame-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0c100f)](https://t.me/neofastgame)
 [![Website](https://img.shields.io/badge/Website-neofast-2ee6a6?style=for-the-badge&labelColor=0c100f)](https://neoauroraproject.github.io/neofast/)
 
@@ -24,7 +25,7 @@
 
 <div dir="rtl">
 
-نئوفست یک بهینه‌ساز اتصال بازی برای ویندوز است. **فقط ترافیک خودِ بازی** را از مسیرهای اختصاصی و پایدار عبور می‌دهد تا پینگ، نوسان (جیتر) و افت پکت کمتر شود. نئوفست **VPN نیست**: مرورگر، دانلودها و برنامه‌های دیگر دست نمی‌خورند.
+نئوفست یک بهینه‌ساز اتصال بازی برای **ویندوز و اندروید** است. **فقط ترافیک خودِ بازی** را از مسیرهای اختصاصی و پایدار عبور می‌دهد تا پینگ، نوسان (جیتر) و افت پکت کمتر شود. نئوفست **VPN نیست**: مرورگر، دانلودها و برنامه‌های دیگر دست نمی‌خورند.
 
 ## امکانات
 
@@ -54,6 +55,33 @@
 
 <div dir="rtl">
 
+## نئوفست برای اندروید
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.56/NeoFast-android.apk"><img src="https://img.shields.io/badge/دانلود_برای_اندروید-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="دانلود برای اندروید" height="44"></a>
+
+<table>
+<tr>
+<td width="33%"><img src="docs/assets/gallery/android-home-fa.webp" alt="صفحه‌ی اصلی نئوفست اندروید"></td>
+<td width="33%"><img src="docs/assets/gallery/android-regions-fa.webp" alt="پینگ تا مناطق در اندروید"></td>
+<td width="33%"><img src="docs/assets/gallery/android-stats-fa.webp" alt="آمار زنده در اندروید"></td>
+</tr>
+</table>
+
+</div>
+
+<div dir="rtl">
+
+همان نئوفست، همان لایسنس، همان طراحی؛ حالا روی گوشی. فقط ترافیک بازی‌هایی که انتخاب می‌کنید از مسیر نئوفست می‌رود و بقیه‌ی برنامه‌ها مستقیم وصل می‌مانند.
+
+- اندروید ۷ به بالا (arm64 و armv7) · حجم: ۶۴٫۹ مگابایت
+- همان کلید لایسنس ویندوز روی گوشی هم کار می‌کند (تا سقف دستگاه‌های پلن شما).
+- نصب: فایل APK را دانلود و باز کنید؛ اگر اندروید پرسید، «نصب از این منبع» را مجاز کنید.
+- SHA-256: `4d08f8f8af5c2c6c65343be67d9831b10c44752ffffe5a1d090812be8205567b`
+
 ## نصب و خرید
 
 1. آخرین نسخه را از [Releases](https://github.com/neoauroraproject/neofast/releases/latest) یا [سایت](https://neoauroraproject.github.io/neofast/) بگیرید: `NeoFast-Setup-<نسخه>-amd64.exe`
@@ -78,7 +106,7 @@
 
 ## English
 
-NeoFast is a game connection optimizer for Windows. It sends **only your game's traffic** over dedicated, stable routes to cut ping, jitter and packet loss. It is **not a VPN**: your browser, downloads and other apps are untouched.
+NeoFast is a game connection optimizer for **Windows and Android**. It sends **only your game's traffic** over dedicated, stable routes to cut ping, jitter and packet loss. It is **not a VPN**: your browser, downloads and other apps are untouched.
 
 🌐 **Website:** [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/) · 🛒 **Buy:** Telegram [@neofastgame](https://t.me/neofastgame)
 
@@ -97,6 +125,16 @@ NeoFast is a game connection optimizer for Windows. It sends **only your game's 
 <td width="50%"><img src="docs/assets/gallery/direct-pubg-en.webp" alt="Direct ping to PUBG regions"></td>
 </tr>
 </table>
+
+### Android
+
+<div align="center">
+
+<a href="https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.56/NeoFast-android.apk"><img src="https://img.shields.io/badge/Download_for_Android-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="Download for Android" height="44"></a>
+
+</div>
+
+Same NeoFast, same license, same look, on your phone. Only the games you pick go through NeoFast; every other app stays direct. Android 7+ (arm64, armv7), 64.9 MB. Your license key works on the phone too, up to your plan's device limit. SHA-256: `4d08f8f8af5c2c6c65343be67d9831b10c44752ffffe5a1d090812be8205567b`
 
 **Install:** download `NeoFast-Setup-<version>-amd64.exe` from [Releases](https://github.com/neoauroraproject/neofast/releases/latest) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a subscription from [@neofastgame](https://t.me/neofastgame).
 

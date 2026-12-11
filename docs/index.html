@@ -72,6 +72,12 @@ button{font:inherit;color:inherit}
 .btn-tg{color:#fff;background:linear-gradient(180deg,#3fb4ef,var(--tg));box-shadow:0 10px 30px -10px rgba(34,158,217,.7)}
 .btn-tg:hover{transform:translateY(-2px);box-shadow:0 16px 40px -10px rgba(34,158,217,.85)}
 .btn-sm{height:40px;padding:0 16px;font-size:14px}
+.btn-ghost{color:var(--text);background:rgba(255,255,255,.04);box-shadow:0 0 0 1px var(--line2) inset}
+.btn-ghost:hover{transform:translateY(-2px);background:rgba(46,230,166,.08);box-shadow:0 0 0 1px rgba(46,230,166,.45) inset}
+.droid-dl{margin:34px auto 0;max-width:640px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.droid-dl .facts{width:100%;max-width:480px;margin-bottom:0}
+.droid-dl code{word-break:break-all}
+.droid-dl .fine{padding-inline:8px}
 .btn:focus-visible,.lang:focus-visible,a:focus-visible,summary:focus-visible,.boost:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
 
 /* hero */
@@ -190,6 +196,15 @@ h2.t{font-size:clamp(28px,3.8vw,44px);line-height:1.25;margin:8px 0 12px;font-we
 .game::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint)}
 .marquee-note{text-align:center;color:var(--dim);font-size:14px;margin:14px 0 0}
 
+/* android */
+.droid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;max-width:900px;margin:0 auto;align-items:end}
+.phone{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px}
+.phone .frame{width:100%;max-width:260px;aspect-ratio:540/1152;border-radius:34px;border:7px solid #1d2422;background:#0b0f0e;overflow:hidden;box-shadow:0 30px 60px -28px rgba(0,0,0,.9),0 0 0 1px var(--line2);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.phone:hover .frame{transform:translateY(-6px);box-shadow:0 34px 70px -28px rgba(0,0,0,.95),0 0 50px -18px rgba(46,230,166,.45)}
+.phone.mid .frame{max-width:290px;border-color:#26302d}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.phone figcaption{font-size:14.5px;font-weight:700;color:var(--muted);text-align:center}
+@media (max-width:720px){.droid{grid-template-columns:1fr;max-width:300px}.phone.mid{order:-1}}
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .shot{position:relative;margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line2);background:#0b0f0e;cursor:zoom-in;padding:0;text-align:start;transition:transform .5s var(--ease),border-color .4s,box-shadow .5s var(--ease)}
@@ -312,6 +327,7 @@ footer a:hover{color:var(--mint)}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></symbol>
+    <symbol id="i-android" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16V11a7 7 0 0 1 14 0v5z"/><path d="M8 4.5 9.5 7M16 4.5 14.5 7"/><path d="M5 16v2a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18v-2"/></g><circle cx="9.5" cy="11.5" r="1" fill="currentColor"/><circle cx="14.5" cy="11.5" r="1" fill="currentColor"/></symbol>
     <symbol id="i-win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3zm0 13 7.5 1.1v-7H3zm8.4 1.2L21 21V12.6h-9.6zM11.4 4.3V11.5H21V3z"/></symbol>
     <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.3 1.9 11.8c-1-.3-1-1 .2-1.5L20.5 3.2c.9-.3 1.6.2 1.4 1.1z"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
@@ -345,7 +361,7 @@ footer a:hover{color:var(--mint)}
     <a class="brand" href="#top"><img src="assets/logo-192.png" alt="" width="34" height="34"><span data-en="NeoFast">نئوفست</span></a>
     <ul>
       <li><a href="#features" data-en="Features">ویژگی‌ها</a></li>
-      <li><a href="#gallery" data-en="Screenshots">تصاویر</a></li>
+      <li><a href="#gallery" data-en="Screenshots">تصاویر</a></li><li><a href="#android" data-en="Android">اندروید</a></li>
       <li><a href="#get" data-en="Download & buy">دانلود و خرید</a></li>
       <li><a href="#faq" data-en="FAQ">سؤالات</a></li>
     </ul>
@@ -364,10 +380,12 @@ footer a:hover{color:var(--mint)}
     <p class="lead rv d2" data-en="NeoFast sends <strong>only your game's traffic</strong> over dedicated, stable routes, for lower ping, steady jitter and no packet loss. Not a VPN: everything else on your PC stays as it is.">نئوفست <strong>فقط ترافیک بازی</strong> را از مسیرهای اختصاصی و پایدار می‌برد؛ پینگ کمتر، نوسان کمتر، بدون افت پکت. VPN نیست و بقیه‌ی برنامه‌ها دست نمی‌خورند.</p>
     <div class="cta-row rv d3">
       <a class="btn btn-primary dl-link" href="https://github.com/neoauroraproject/neofast/releases/latest"><svg width="22" height="22"><use href="#i-win"/></svg><span data-en="Download for Windows">دانلود برای ویندوز</span></a>
+      <a class="btn btn-ghost dl-apk" href="https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.56/NeoFast-android.apk" download><svg width="22" height="22"><use href="#i-android"/></svg><span data-en="Download for Android">دانلود برای اندروید</span></a>
       <a class="btn btn-tg bot-link" href="https://t.me/neofastgame" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-tg"/></svg><span data-en="Buy a subscription">خرید اشتراک</span></a>
     </div>
     <div class="meta rv d3">
       <span><svg width="15" height="15"><use href="#i-check"/></svg><span data-en="Windows 10 / 11, 64-bit">ویندوز ۱۰ و ۱۱، ۶۴ بیتی</span></span>
+      <span><svg width="15" height="15"><use href="#i-check"/></svg><span data-en="Android 7 and up">اندروید ۷ به بالا</span></span>
       <span><svg width="15" height="15"><use href="#i-check"/></svg><span data-en="Free ping check, no sign-up">دیدن پینگ رایگان و بدون ثبت‌نام</span></span>
     </div>
 
@@ -459,6 +477,31 @@ footer a:hover{color:var(--mint)}
   </div>
 </section>
 
+<section class="sec" id="android">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow" data-en="Android">نسخه‌ی اندروید</span>
+      <h2 class="t" data-en="NeoFast, now on your phone">نئوفست، حالا روی گوشی</h2>
+      <p style="margin:0;color:var(--muted)" data-en="The same short route to the game server, as a native Android app. Only the game goes through the tunnel; Telegram, Instagram and YouTube stay as they are.">همان مسیر کوتاه‌تر تا سرور بازی، در یک برنامه‌ی بومی اندروید. فقط ترافیک بازی از تونل می‌رود؛ تلگرام، اینستاگرام و یوتیوب دست نمی‌خورند.</p>
+    </div>
+    <div class="droid">
+      <figure class="phone rv"><div class="frame"><img src="assets/gallery/android-regions-fa.webp" alt="" loading="lazy" width="540" height="1152"></div><figcaption data-en="Your ping to every region, free">پینگ شما تا هر منطقه، رایگان</figcaption></figure>
+      <figure class="phone mid rv d1"><div class="frame"><img src="assets/gallery/android-home-fa.webp" alt="" loading="lazy" width="540" height="1152"></div><figcaption data-en="Game found and ready to boost">بازی پیدا شد، آماده‌ی بوست</figcaption></figure>
+      <figure class="phone rv d2"><div class="frame"><img src="assets/gallery/android-stats-fa.webp" alt="" loading="lazy" width="540" height="1152"></div><figcaption data-en="Live ping and packet loss">پینگ و افت پکت زنده</figcaption></figure>
+    </div>
+    <div class="droid-dl rv">
+      <a class="btn btn-primary dl-apk" href="https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.56/NeoFast-android.apk" download><svg width="22" height="22"><use href="#i-android"/></svg><span data-en="Download for Android">دانلود برای اندروید</span></a>
+      <div class="facts">
+        <div><small data-en="Version">نسخه</small><b class="ltr" id="aVer">v2.4.56</b></div>
+        <div><small data-en="Size">حجم</small><b id="aSize" data-en="64.9 MB">۶۴٫۹ مگابایت</b></div>
+        <div><small data-en="Android">اندروید</small><b data-en="7 and up">۷ به بالا</b></div>
+      </div>
+      <p class="fine" data-en="Open the downloaded file and allow installing from this source if Android asks. Then sign in with your license key.">فایل دانلودشده را باز کنید و اگر اندروید پرسید، اجازه‌ی نصب از این منبع را بدهید. بعد با کلید لایسنس خود وارد شوید.</p>
+      <p class="fine">SHA-256: <code id="aSha">4d08f8f8af5c2c6c65343be67d9831b10c44752ffffe5a1d090812be8205567b</code></p>
+    </div>
+  </div>
+</section>
+
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot" hidden>
   <button class="x" type="button" aria-label="Close">&times;</button>
   <button class="pv" type="button" aria-label="Previous">&#8250;</button>
@@ -496,7 +539,7 @@ footer a:hover{color:var(--mint)}
           <li><svg width="14" height="14"><use href="#i-check"/></svg><span data-en="Support and news">پشتیبانی و اخبار</span></li>
         </ul>
         <div class="cta-row"><a class="btn btn-tg bot-link" href="https://t.me/neofastgame" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-tg"/></svg><span data-en="Open the bot">باز کردن ربات</span></a></div>
-        <p class="fine" data-en="Android app: coming soon.">نسخه‌ی اندروید: به‌زودی.</p>
+        <p class="fine"><a href="#android" data-en="The Android app is ready too.">نسخه‌ی اندروید هم آماده است.</a></p>
       </div>
     </div>
   </div>
@@ -808,6 +851,8 @@ fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accep
   .then(r => r.ok ? r.json() : null)
   .then(j => {
     if (!j) return;
+    const apk = (j.assets || []).find(a => /android.*\.apk$/i.test(a.name));
+    if (apk) $$(".dl-apk").forEach(l => l.href = apk.browser_download_url);
     const a = (j.assets || []).find(a => /Setup-.*\.exe$/i.test(a.name));
     if (!a) return;
     const m = (j.body || "").match(/SHA-256[^`]*`([0-9a-f]{64})`/i);
