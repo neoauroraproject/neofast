@@ -8,14 +8,45 @@
 
 ### 🌐 [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/)
 
-[![Download for Windows](https://img.shields.io/github/v/release/neoauroraproject/neofast?label=Download%20for%20Windows&logo=windows&logoColor=white&style=for-the-badge&color=2ee6a6&labelColor=0c100f)](https://github.com/neoauroraproject/neofast/releases/latest)
-[![Download for Android](https://img.shields.io/badge/Download%20for%20Android-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f)](https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.56/NeoFast-android.apk)
+[![Download for Windows](https://img.shields.io/github/v/release/neoauroraproject/neofast?label=Download%20for%20Windows&logo=windows&logoColor=white&style=for-the-badge&color=2ee6a6&labelColor=0c100f)](https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=github)
+[![Download for Android](https://img.shields.io/badge/Download%20for%20Android-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f)](https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github)
 [![Buy on Telegram](https://img.shields.io/badge/Buy-@neofastgame-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0c100f)](https://t.me/neofastgame)
 [![Website](https://img.shields.io/badge/Website-neofast-2ee6a6?style=for-the-badge&labelColor=0c100f)](https://neoauroraproject.github.io/neofast/)
 
 [فارسی](#فارسی) · [English](#english)
 
 <img src="docs/assets/gallery/stats-fa.webp" alt="آمار زنده: پینگ مستقیم در برابر نئوفست" width="100%">
+
+<table>
+<tr>
+<td align="center" width="25%">
+<a href="https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=github"><img src="https://img.shields.io/badge/-Windows-0c100f?style=flat-square&logo=windows&logoColor=2ee6a6" height="22" alt=""></a><br>
+<b>دانلود برای ویندوز</b><br>
+<sub>Windows 10 / 11 · 64-bit · .exe</sub><br>
+<a href="https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=github"><img src="https://img.shields.io/github/v/release/neoauroraproject/neofast?filter=v*&label=%E2%AC%87%20Download&style=for-the-badge&color=2ee6a6&labelColor=0c100f" alt="Download for Windows"></a>
+</td>
+<td align="center" width="25%">
+<a href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github"><img src="https://img.shields.io/badge/-Android-0c100f?style=flat-square&logo=android&logoColor=3ddc84" height="22" alt=""></a><br>
+<b>دانلود برای اندروید</b><br>
+<sub>Android 7+ · .apk</sub><br>
+<a href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github"><img src="https://img.shields.io/github/v/release/neoauroraproject/neofast?filter=android-v*&label=%E2%AC%87%20Download&style=for-the-badge&color=3ddc84&labelColor=0c100f" alt="Download for Android"></a>
+</td>
+<td align="center" width="25%">
+<a href="https://t.me/neofastgame"><img src="https://img.shields.io/badge/-Telegram-0c100f?style=flat-square&logo=telegram&logoColor=229ed9" height="22" alt=""></a><br>
+<b>خرید اشتراک</b><br>
+<sub>ربات رسمی · Official bot</sub><br>
+<a href="https://t.me/neofastgame"><img src="https://img.shields.io/badge/@neofastgame-Buy-229ed9?style=for-the-badge&labelColor=0c100f" alt="Buy on Telegram"></a>
+</td>
+<td align="center" width="25%">
+<a href="https://t.me/neofastchannel"><img src="https://img.shields.io/badge/-News-0c100f?style=flat-square&logo=telegram&logoColor=229ed9" height="22" alt=""></a><br>
+<b>کانال اخبار</b><br>
+<sub>نسخه‌های جدید و اطلاعیه‌ها</sub><br>
+<a href="https://t.me/neofastchannel"><img src="https://img.shields.io/badge/@neofastchannel-Join-229ed9?style=for-the-badge&labelColor=0c100f" alt="Telegram channel"></a>
+</td>
+</tr>
+</table>
+<sub>دکمه‌ها مستقیم آخرین نسخه را دانلود می‌کنند · The buttons download the latest version directly</sub>
+
 
 </div>
 
@@ -61,7 +92,7 @@
 
 <div align="center">
 
-<a href="https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.56/NeoFast-android.apk"><img src="https://img.shields.io/badge/دانلود_برای_اندروید-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="دانلود برای اندروید" height="44"></a>
+<a href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github"><img src="https://img.shields.io/badge/دانلود_برای_اندروید-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="دانلود برای اندروید" height="44"></a>
 
 <table>
 <tr>
@@ -84,7 +115,7 @@
 
 ## نصب و خرید
 
-1. آخرین نسخه را از [Releases](https://github.com/neoauroraproject/neofast/releases/latest) یا [سایت](https://neoauroraproject.github.io/neofast/) بگیرید: `NeoFast-Setup-<نسخه>-amd64.exe`
+1. آخرین نسخه را [مستقیم از این لینک](https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=github) یا از [سایت](https://neoauroraproject.github.io/neofast/) بگیرید: `NeoFast-Setup-<نسخه>-amd64.exe`
 2. اجرا و نصب کنید (ویندوز ۱۰ نسخه‌ی ۱۸۰۹ به بعد یا ویندوز ۱۱، ۶۴ بیتی).
 3. دیدن پینگ رایگان است و ثبت‌نام نمی‌خواهد. برای بوست، اشتراک را از ربات تلگرام [@neofastgame](https://t.me/neofastgame) بخرید و کلید لایسنس را در برنامه وارد کنید.
 
@@ -130,12 +161,12 @@ NeoFast is a game connection optimizer for **Windows and Android**. It sends **o
 
 <div align="center">
 
-<a href="https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.56/NeoFast-android.apk"><img src="https://img.shields.io/badge/Download_for_Android-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="Download for Android" height="44"></a>
+<a href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github"><img src="https://img.shields.io/badge/Download_for_Android-v2.4.56-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="Download for Android" height="44"></a>
 
 </div>
 
 Same NeoFast, same license, same look, on your phone. Only the games you pick go through NeoFast; every other app stays direct. Android 7+ (arm64, armv7), 64.9 MB. Your license key works on the phone too, up to your plan's device limit. SHA-256: `4d08f8f8af5c2c6c65343be67d9831b10c44752ffffe5a1d090812be8205567b`
 
-**Install:** download `NeoFast-Setup-<version>-amd64.exe` from [Releases](https://github.com/neoauroraproject/neofast/releases/latest) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a subscription from [@neofastgame](https://t.me/neofastgame).
+**Install:** download `NeoFast-Setup-<version>-amd64.exe` [directly from this link](https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=github) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a subscription from [@neofastgame](https://t.me/neofastgame).
 
 This repository hosts the public releases, the update feed and the website. The application is proprietary; see [LICENSE](LICENSE).
