@@ -111,7 +111,7 @@
 - اندروید ۷ به بالا (arm64 و armv7) · حجم: ۶۴٫۹ مگابایت
 - همان کلید لایسنس ویندوز روی گوشی هم کار می‌کند (تا سقف دستگاه‌های پلن شما).
 - نصب: فایل APK را دانلود و باز کنید؛ اگر اندروید پرسید، «نصب از این منبع» را مجاز کنید.
-- SHA-256: `64b97def7b2778da876ef29bfbfa8f6eb40246939fd222f6d64af7f1b0e7ccc5`
+- SHA-256: `76eb2b521d3d8fc7ef0944c36427e77a87a22b2da761deb5feeb800bada9d40f`
 
 ## نصب و خرید
 
@@ -165,7 +165,7 @@ NeoFast is a game connection optimizer for **Windows and Android**. It sends **o
 
 </div>
 
-Same NeoFast, same license, same look, on your phone. Only the games you pick go through NeoFast; every other app stays direct. Android 7+ (arm64, armv7), 64.9 MB. Your license key works on the phone too, up to your plan's device limit. SHA-256: `64b97def7b2778da876ef29bfbfa8f6eb40246939fd222f6d64af7f1b0e7ccc5`
+Same NeoFast, same license, same look, on your phone. Only the games you pick go through NeoFast; every other app stays direct. Android 7+ (arm64, armv7), 64.9 MB. Your license key works on the phone too, up to your plan's device limit. SHA-256: `76eb2b521d3d8fc7ef0944c36427e77a87a22b2da761deb5feeb800bada9d40f`
 
 **Install:** download `NeoFast-Setup-<version>-amd64.exe` [directly from this link](https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=github) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a subscription from [@neofastgame](https://t.me/neofastgame).
 
