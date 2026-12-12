@@ -583,6 +583,22 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 $$(".bot-link").forEach(a => a.href = "https://t.me/" + BOT);
 $$(".channel-link").forEach(a => a.href = "https://t.me/" + CHANNEL);
+/* ===== anonymous visit counter (NeoFast hub; no cookie, nothing personal kept) ===== */
+const STATS = "https://neofast-hub.hossein-m466.workers.dev/api/v1/site/hit";
+function beacon(e) {
+  try {
+    const body = JSON.stringify({ e, p: location.pathname, r: e === "view" ? document.referrer : "", l: document.documentElement.lang || "fa" });
+    if (!(navigator.sendBeacon && navigator.sendBeacon(STATS, new Blob([body], { type: "text/plain" })))) fetch(STATS, { method: "POST", body, keepalive: true, mode: "no-cors" });
+  } catch (_) {}
+}
+beacon("view");
+document.addEventListener("click", ev => {
+  const a = ev.target.closest && ev.target.closest("a");
+  if (!a) return;
+  const c = a.classList;
+  const e = c.contains("dl-link") ? "dl_win" : c.contains("dl-apk") ? "dl_apk" : c.contains("bot-link") ? "buy" : c.contains("channel-link") ? "channel" : /github\.com/.test(a.href) ? "github" : "";
+  if (e) beacon(e);
+}, true);
 
 /* ---------- language ---------- */
 let lang = (() => { try { return localStorage.getItem("nf-lang") || "fa"; } catch { return "fa"; } })();
