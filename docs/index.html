@@ -536,9 +536,10 @@ footer a:hover{color:var(--mint)}
         <ul class="ticks">
           <li><svg width="14" height="14"><use href="#i-check"/></svg><span data-en="Buy or renew a subscription">خرید و تمدید اشتراک</span></li>
           <li><svg width="14" height="14"><use href="#i-check"/></svg><span data-en="Get your license key right away">دریافت فوری کلید لایسنس</span></li>
-          <li><svg width="14" height="14"><use href="#i-check"/></svg><span data-en="Support and news">پشتیبانی و اخبار</span></li>
+          <li><svg width="14" height="14"><use href="#i-check"/></svg><span data-en="News and updates: @neofastchannel">اخبار و آپدیت‌ها: <span class="ltr">@neofastchannel</span></span></li>
+          <li><svg width="14" height="14"><use href="#i-check"/></svg><span data-en="Support">پشتیبانی</span></li>
         </ul>
-        <div class="cta-row"><a class="btn btn-tg bot-link" href="https://t.me/neofastgame" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-tg"/></svg><span data-en="Open the bot">باز کردن ربات</span></a></div>
+        <div class="cta-row"><a class="btn btn-tg bot-link" href="https://t.me/neofastgame" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-tg"/></svg><span data-en="Open the bot">باز کردن ربات</span></a><a class="btn btn-ghost channel-link" href="https://t.me/neofastchannel" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-tg"/></svg><span data-en="News channel">کانال اخبار</span></a></div>
         <p class="fine"><a href="#android" data-en="The Android app is ready too.">نسخه‌ی اندروید هم آماده است.</a></p>
       </div>
     </div>
@@ -553,6 +554,7 @@ footer a:hover{color:var(--mint)}
       <details class="rv"><summary><span data-en="How much will my ping drop?">پینگم چقدر کم می‌شود؟</span><span class="pm"></span></summary><p data-en="It depends on your internet, city and game region, so we don't promise a made-up number. Check your real ping for free first; the app shows the direct line next to the boosted one, and says so if direct is better.">به اینترنت، شهر و منطقه‌ی بازی بستگی دارد و عدد ساختگی قول نمی‌دهیم. اول پینگ واقعی‌تان را رایگان ببینید؛ برنامه خط مستقیم را کنار خط بوست نشان می‌دهد و اگر مسیر مستقیم بهتر باشد، همین را می‌گوید.</p></details>
       <details class="rv"><summary><span data-en="Can I get banned?">ممکن است بن شوم؟</span><span class="pm"></span></summary><p data-en="NeoFast works only at the network level and never touches game files, memory or processes. Anti-cheat goes the same route as the game and your IP stays the same for the whole match.">نئوفست فقط در سطح شبکه کار می‌کند و به فایل، حافظه یا پروسه‌ی بازی دست نمی‌زند. ضدتقلب از همان مسیر بازی می‌رود و آی‌پی شما در کل مسابقه ثابت می‌ماند.</p></details>
       <details class="rv"><summary><span data-en="How do I buy?">چطور بخرم؟</span><span class="pm"></span></summary><p data-en="Open @neofastgame in Telegram, buy a subscription, and enter the license key in NeoFast. Then press Boost.">ربات @neofastgame را در تلگرام باز کنید، اشتراک بخرید و کلید لایسنس را در نئوفست وارد کنید. بعد دکمه‌ی «بوست» را بزنید.</p></details>
+      <details class="rv"><summary><span data-en="Where do I get news and updates?">اخبار و آپدیت‌ها را کجا ببینم؟</span><span class="pm"></span></summary><p data-en="Join our Telegram channel @neofastchannel for new versions, news and service notices.">در کانال تلگرام ما @neofastchannel عضو شوید: نسخه‌های جدید، اخبار و اطلاعیه‌های سرویس آنجا اعلام می‌شود.</p></details>
     </div>
   </div>
 </section>
@@ -564,6 +566,7 @@ footer a:hover{color:var(--mint)}
     <nav>
       <a href="#get" data-en="Download">دانلود</a>
       <a class="bot-link" href="https://t.me/neofastgame" target="_blank" rel="noopener" data-en="Buy in Telegram">خرید از تلگرام</a>
+      <a class="channel-link" href="https://t.me/neofastchannel" target="_blank" rel="noopener" data-en="Telegram channel">کانال تلگرام</a>
       <a href="https://github.com/neoauroraproject/neofast" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </div>
@@ -573,11 +576,13 @@ footer a:hover{color:var(--mint)}
 /* ===== settings ===== */
 const REPO = "neoauroraproject/neofast";
 const BOT  = "neofastgame";               // Telegram bot username (without @)
+const CHANNEL = "neofastchannel";         // Telegram news channel (without @)
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 $$(".bot-link").forEach(a => a.href = "https://t.me/" + BOT);
+$$(".channel-link").forEach(a => a.href = "https://t.me/" + CHANNEL);
 
 /* ---------- language ---------- */
 let lang = (() => { try { return localStorage.getItem("nf-lang") || "fa"; } catch { return "fa"; } })();
