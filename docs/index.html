@@ -385,8 +385,8 @@ footer a:hover{color:var(--mint)}
     <h1 class="rv d1"><span data-en="A shorter path">مسیر کوتاه‌تر</span> <span class="grad" data-en="to your game server">تا سرور بازی</span></h1>
     <p class="lead rv d2" data-en="NeoFast sends <strong>only your game's traffic</strong> over dedicated, stable routes, for lower ping, steady jitter and no packet loss. Not a VPN: everything else on your PC stays as it is.">نئوفست <strong>فقط ترافیک بازی</strong> را از مسیرهای اختصاصی و پایدار می‌برد؛ پینگ کمتر، نوسان کمتر، بدون افت پکت. VPN نیست و بقیه‌ی برنامه‌ها دست نمی‌خورند.</p>
     <div class="cta-row rv d3">
-      <a class="btn btn-primary dl-link" href="https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=site"><svg width="22" height="22"><use href="#i-win"/></svg><span data-en="Download for Windows">دانلود برای ویندوز</span></a>
-      <a class="btn btn-ghost dl-apk" href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=site"><svg width="22" height="22"><use href="#i-android"/></svg><span data-en="Download for Android">دانلود برای اندروید</span></a>
+      <a class="btn btn-primary dl-link" href="https://github.com/neoauroraproject/neofast/releases/latest"><svg width="22" height="22"><use href="#i-win"/></svg><span data-en="Download for Windows">دانلود برای ویندوز</span></a>
+      <a class="btn btn-ghost dl-apk" href="https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.65/NeoFast-android.apk"><svg width="22" height="22"><use href="#i-android"/></svg><span data-en="Download for Android">دانلود برای اندروید</span></a>
       <a class="btn btn-tg bot-link" href="https://t.me/neofastgame" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-tg"/></svg><span data-en="Buy a subscription">خرید اشتراک</span></a>
     </div>
     <div class="meta rv d3">
@@ -496,7 +496,7 @@ footer a:hover{color:var(--mint)}
       <figure class="phone rv d2"><div class="frame"><img src="assets/gallery/android-stats-fa.webp" alt="" loading="lazy" width="540" height="1152"></div><figcaption data-en="Live ping and packet loss">پینگ و افت پکت زنده</figcaption></figure>
     </div>
     <div class="droid-dl rv">
-      <a class="btn btn-primary dl-apk" href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=site"><svg width="22" height="22"><use href="#i-android"/></svg><span data-en="Download for Android">دانلود برای اندروید</span></a>
+      <a class="btn btn-primary dl-apk" href="https://github.com/neoauroraproject/neofast/releases/download/android-v2.4.65/NeoFast-android.apk"><svg width="22" height="22"><use href="#i-android"/></svg><span data-en="Download for Android">دانلود برای اندروید</span></a>
       <div class="facts">
         <div><small data-en="Version">نسخه</small><b class="ltr" id="aVer">v2.4.65</b></div>
         <div><small data-en="Size">حجم</small><b id="aSize" data-en="65.0 MB">۶۵٫۰ مگابایت</b></div>
@@ -532,7 +532,7 @@ footer a:hover{color:var(--mint)}
           <div><small data-en="Size">حجم</small><b id="fSize">—</b></div>
           <div><small data-en="Released">انتشار</small><b id="fDate">—</b></div>
         </div>
-        <div class="cta-row"><a class="btn btn-primary dl-link" href="https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=site"><svg width="22" height="22"><use href="#i-down"/></svg><span data-en="Download installer">دانلود نصب‌کننده</span></a></div>
+        <div class="cta-row"><a class="btn btn-primary dl-link" href="https://github.com/neoauroraproject/neofast/releases/latest"><svg width="22" height="22"><use href="#i-down"/></svg><span data-en="Download installer">دانلود نصب‌کننده</span></a></div>
         <p class="fine" id="shaLine" hidden>SHA-256: <code id="shaVal"></code></p>
       </div>
       <div class="card c-buy rv d1">
@@ -602,7 +602,10 @@ document.addEventListener("click", ev => {
   const a = ev.target.closest && ev.target.closest("a");
   if (!a) return;
   const c = a.classList;
-  const e = c.contains("bot-link") ? "buy" : c.contains("channel-link") ? "channel" : /github\.com/.test(a.href) ? "github" : "";
+  // a download button that points at GitHub (hub blocked or not answered yet) is
+  // a download, not a visit to the GitHub page
+  const dl = c.contains("dl-link") || c.contains("dl-apk");
+  const e = c.contains("bot-link") ? "buy" : c.contains("channel-link") ? "channel" : !dl && /github\.com/.test(a.href) ? "github" : "";
   if (e) beacon(e);
 }, true);
 
@@ -881,7 +884,14 @@ const run = () => { const want = visible && !document.hidden; if (want && !timer
 new IntersectionObserver(([e]) => { visible = e.isIntersecting; run(); }, { threshold: .05 }).observe(demo);
 document.addEventListener("visibilitychange", run);
 
-/* ---------- latest release (public GitHub API, no token) ---------- */
+/* ---------- download buttons + latest release ----------
+   The buttons start as direct GitHub links: they work where the hub
+   (workers.dev) is blocked, e.g. in Iran, and without JavaScript. When the hub
+   answers they switch to its counted /dl/ links; when it doesn't, the Windows
+   button gets the installer itself from the public GitHub API. */
+const HUB = "https://neofast-hub.hossein-m466.workers.dev";
+const GH_API = "https://api.github.com/repos/neoauroraproject/neofast/releases/latest";
+const GH_DL = "https://github.com/neoauroraproject/neofast/releases/download/";
 let rel = null;
 function renderRelease() {
   if (!rel) return;
@@ -891,14 +901,34 @@ function renderRelease() {
   $("#fDate").textContent = new Date(rel.date).toLocaleDateString(lang === "fa" ? "fa-IR" : "en-US", { month: "short", day: "numeric", year: "numeric" });
   if (rel.sha) { $("#shaVal").textContent = rel.sha; $("#shaLine").hidden = false; }
 }
-fetch("https://neofast-hub.hossein-m466.workers.dev/api/v1/site/latest")
-  .then(r => r.ok ? r.json() : null)
+const setLinks = (sel, href) => $$(sel).forEach(a => a.href = href);
+function getJSON(url, ms) {
+  const ac = new AbortController();
+  const tm = setTimeout(() => ac.abort(), ms);
+  return fetch(url, { signal: ac.signal })
+    .then(r => r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)))
+    .finally(() => clearTimeout(tm));
+}
+function fromGitHub() {
+  return getJSON(GH_API, 10000).then(j => {
+    const a = (j.assets || []).find(x => /^NeoFast-Setup-[\d.]+-amd64\.exe$/.test(x.name));
+    if (!a || !String(a.browser_download_url).startsWith(GH_DL)) return;
+    setLinks(".dl-link", a.browser_download_url);
+    const sha = String(a.digest || "").replace(/^sha256:/, "");
+    rel = { tag: j.tag_name, date: j.published_at, size: a.size, sha: /^[0-9a-f]{64}$/.test(sha) ? sha : "" };
+    renderRelease();
+  });
+}
+getJSON(HUB + "/api/v1/site/latest", 6000)
   .then(j => {
+    setLinks(".dl-link", HUB + "/dl/windows?src=site");
+    setLinks(".dl-apk", HUB + "/dl/android?src=site");
     const w = j && j.windows;
     if (!w) return;
     rel = { tag: w.version, date: w.date, size: w.size, sha: w.sha };
     renderRelease();
-  }).catch(() => {});
+  })
+  .catch(() => fromGitHub().catch(() => {}));
 
 $("#yr").textContent = new Date().getFullYear();
 applyLang();
