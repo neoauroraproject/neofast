@@ -9,7 +9,7 @@
 ### 🌐 [neoauroraproject.github.io/neofast](https://neoauroraproject.github.io/neofast/)
 
 [![Download for Windows](https://img.shields.io/github/v/release/neoauroraproject/neofast?label=Download%20for%20Windows&logo=windows&logoColor=white&style=for-the-badge&color=2ee6a6&labelColor=0c100f)](https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=github)
-[![Download for Android](https://img.shields.io/badge/Download%20for%20Android-v2.4.70-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f)](https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github)
+[![Download for Android](https://img.shields.io/badge/Download%20for%20Android-v2.4.71-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f)](https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github)
 [![Buy on Telegram](https://img.shields.io/badge/Buy-@neofastgame-229ed9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0c100f)](https://t.me/neofastgame)
 [![Website](https://img.shields.io/badge/Website-neofast-2ee6a6?style=for-the-badge&labelColor=0c100f)](https://neoauroraproject.github.io/neofast/)
 
@@ -92,7 +92,7 @@
 
 <div align="center">
 
-<a href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github"><img src="https://img.shields.io/badge/دانلود_برای_اندروید-v2.4.70-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="دانلود برای اندروید" height="44"></a>
+<a href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github"><img src="https://img.shields.io/badge/دانلود_برای_اندروید-v2.4.71-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="دانلود برای اندروید" height="44"></a>
 
 <table>
 <tr>
@@ -108,10 +108,10 @@
 
 همان نئوفست، همان لایسنس، همان طراحی؛ حالا روی گوشی. فقط ترافیک بازی‌هایی که انتخاب می‌کنید از مسیر نئوفست می‌رود و بقیه‌ی برنامه‌ها مستقیم وصل می‌مانند.
 
-- اندروید ۷ به بالا (arm64 و armv7) · حجم: ۶۵٫۱ مگابایت
+- اندروید ۷ به بالا (arm64 و armv7) · حجم: ۶۵٫۲ مگابایت
 - همان کلید لایسنس ویندوز روی گوشی هم کار می‌کند (تا سقف دستگاه‌های پلن شما).
 - نصب: فایل APK را دانلود و باز کنید؛ اگر اندروید پرسید، «نصب از این منبع» را مجاز کنید.
-- SHA-256: `f1b747c28f847d04990644562753a6a038b7b3dc794bdee8387ce3256728328b`
+- SHA-256: `88e56d0bab804f2a950a175f2ee864b0d58c464de966f1a54fcfdbfb64e0deea`
 
 ## نصب و خرید
 
@@ -161,11 +161,11 @@ NeoFast is a game connection optimizer for **Windows and Android**. It sends **o
 
 <div align="center">
 
-<a href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github"><img src="https://img.shields.io/badge/Download_for_Android-v2.4.70-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="Download for Android" height="44"></a>
+<a href="https://neofast-hub.hossein-m466.workers.dev/dl/android?src=github"><img src="https://img.shields.io/badge/Download_for_Android-v2.4.71-3ddc84?style=for-the-badge&logo=android&logoColor=white&labelColor=0c100f" alt="Download for Android" height="44"></a>
 
 </div>
 
-Same NeoFast, same license, same look, on your phone. Only the games you pick go through NeoFast; every other app stays direct. Android 7+ (arm64, armv7), 65.1 MB. Your license key works on the phone too, up to your plan's device limit. SHA-256: `f1b747c28f847d04990644562753a6a038b7b3dc794bdee8387ce3256728328b`
+Same NeoFast, same license, same look, on your phone. Only the games you pick go through NeoFast; every other app stays direct. Android 7+ (arm64, armv7), 65.2 MB. Your license key works on the phone too, up to your plan's device limit. SHA-256: `88e56d0bab804f2a950a175f2ee864b0d58c464de966f1a54fcfdbfb64e0deea`
 
 **Install:** download `NeoFast-Setup-<version>-amd64.exe` [directly from this link](https://neofast-hub.hossein-m466.workers.dev/dl/windows?src=github) (Windows 10 1809+ or Windows 11, 64-bit). Checking your ping needs no account; boosting needs a subscription from [@neofastgame](https://t.me/neofastgame).
 
